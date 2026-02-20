@@ -1,0 +1,94 @@
+body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f6f6f6;
+    }
+
+    .about-container {
+        max-width: 1200px;
+        margin: 50px auto;
+        padding: 20px;
+    }
+
+    .about-header {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .about-header h1 {
+        color: #333;
+        font-size: 2.5em;
+        margin-bottom: 20px;
+    }
+
+    .about-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+    }
+
+    .about-card {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .about-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .about-card i {
+        font-size: 2.5em;
+        color: #4a90e2;
+        margin-bottom: 20px;
+    }
+
+    .about-card h3 {
+        color: #333;
+        margin-bottom: 15px;
+    }
+
+    .about-card p {
+        color: #666;
+        line-height: 1.6;
+    }
+
+    .store-info {
+        text-align: center;
+        margin-top: 50px;
+        padding: 30px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .store-info h2 {
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    .contact-info {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 20px;
+    }
+
+    .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .contact-item i {
+        color: #4a90e2;
+    }
+
+    footer {
+        background-color: #f6f6f6;
+        color: rgb(0, 0, 0);
+    }

@@ -1,0 +1,48 @@
+body {
+    background-color: #f6f6f6	;
+}
+
+.btn-primary{
+    background-color: #191970 !important;
+    border-color: #191970 !important;
+}
+
+.card {
+    transition: transform 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-image-container {
+    height: 33vh;
+    overflow: hidden;
+}
+
+.card-image-container img {
+    object-fit: cover;
+}
+
+.alert{
+    animation: slideDown 0.7s ease-in;
+    position: fixed;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    height: auto;
+    top: 54px;
+    z-index: 100;
+}
+
+@keyframes slideDown {
+    0% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

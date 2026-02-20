@@ -1,0 +1,13 @@
+body {
+    background-color: #f6f6f6	;
+}
+
+.btn-primary{
+    background-color: #191970 !important;
+    border-color: #191970 !important;
+}
+
+.sticky-image {
+    position: sticky;
+    top: 55px;
+}

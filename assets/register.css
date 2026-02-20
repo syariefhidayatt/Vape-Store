@@ -1,0 +1,71 @@
+body {
+    background: linear-gradient(120deg, #a1c4fd 0%, #c2e9fb 100%);
+    min-height: 100vh;
+}
+
+.register-container {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    /* margin-top: 20px; */
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-control {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    transition: all 0.3s;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 10px rgba(161, 196, 253, 0.5);
+    border-color: #a1c4fd;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #4e73df, #224abe);
+    border: none;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(78, 115, 223, 0.4);
+}
+
+.card-header {
+    background: transparent;
+    border-bottom: none;
+    padding: 20px 0;
+}
+
+.card-header h3 {
+    color: #224abe;
+    font-weight: bold;
+}
+
+label {
+    color: #495057;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.text-center a {
+    color: #4e73df;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.text-center a:hover {
+    color: #224abe;
+}
